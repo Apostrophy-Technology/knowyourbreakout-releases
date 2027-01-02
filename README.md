@@ -1,6 +1,6 @@
 # Know Your Breakout
 
-Installers for **Know Your Breakout**, a Windows desktop app that shows which stocks are breaking out, for NSE and BSE equities.
+Installers for **Know Your Breakout**, a desktop app that shows which stocks are breaking out, for NSE and BSE equities.
 
 **[Download it from knowyourbreakout.com](https://knowyourbreakout.com/download)**
 
@@ -24,15 +24,15 @@ Know Your Breakout measures and shows. It doesn't give investment advice, and it
 
 | | |
 |---|---|
-| Computer | Windows 10 or 11, 64-bit |
+| Computer | One that our [download page](https://knowyourbreakout.com/download) lists |
 | Account | A Know Your Breakout account, made on [our website](https://knowyourbreakout.com) |
 | Market data | An account with a supported broker, listed on our website |
 
 ## Install it
 
 1. Download the installer, the file ending in `-setup.exe`, and run it.
-2. If Windows shows "Windows protected your PC", and you got the file from our website or this page, click **More info**, then
-   **Run anyway**. Windows shows this for new apps it hasn't seen many times yet.
+2. If you see a "protected your PC" message, and you got the file from our website or this page, click **More info**, then
+   **Run anyway**. It appears for new apps that haven't been downloaded many times yet.
 3. Open Know Your Breakout from the Start menu and sign in.
 
 ## Updates
@@ -44,7 +44,7 @@ from us. You don't need to come back here.
 
 | File | What it is |
 |---|---|
-| `…-setup.exe` | The Windows installer |
+| `…-setup.exe` | The installer |
 | `latest.json` | Tells installed apps about the newest version. Not for you to download |
 | Source code (zip, tar.gz) | Added by GitHub to every release. It holds only this page, not the app's code |
 
